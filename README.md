@@ -12,6 +12,8 @@ attached to a debug Chrome started from a *copy* of your logged-in profile.
 > Contains **no** org/project identifiers or exported data — configure your own
 > via environment variables. See "Security" below.
 
+> **Deep-dive & lessons learned:** [docs/PLAYBOOK.md](docs/PLAYBOOK.md)
+
 ## What's inside
 
 | File | Purpose |
