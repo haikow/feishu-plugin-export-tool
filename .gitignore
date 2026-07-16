@@ -1,0 +1,14 @@
+# never commit exported data or local state
+exports/
+*.xmind
+*-testcases.md
+chrome-debug-profile/
+# python
+venv/
+.venv/
+__pycache__/
+*.pyc
+# playwright / misc
+.playwright-cli/
+*.log
+.DS_Store
